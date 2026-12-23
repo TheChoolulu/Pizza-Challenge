@@ -80,3 +80,20 @@ html[data-device="phone"] .scene{padding:6px}html[data-device="phone"] .case-des
 @keyframes scorePulse{from{transform:translateY(3px);opacity:.55}to{transform:translateY(0);opacity:1}}
 .last-score{animation:scorePulse .28s ease-out}
 @media(prefers-reduced-motion:reduce){.last-score{animation:none}}
+
+/* v16: curated evidence, local photographs and clear recipe comparison */
+.local-photo img{display:block;width:100%;background:#f7efd9;object-fit:contain;max-height:340px}
+.local-photo.compact-visual img{height:165px;max-height:220px;object-fit:contain}
+.local-photo.inspection-photo img{object-fit:cover;height:clamp(190px,30vw,300px);object-position:center}
+.local-photo.zoomed img{height:auto;max-height:none;object-fit:contain}
+.source-credit{display:inline-block;vertical-align:middle;text-align:left;font-size:11px;max-width:100%}.source-credit summary{cursor:pointer}
+.document-map{background-color:#f3e5bc;background-image:linear-gradient(#9a9a6a24 1px,transparent 1px),linear-gradient(90deg,#9a9a6a24 1px,transparent 1px);background-size:24px 24px;border:2px solid #907e5a}
+.document-transit,.document-currency{border:2px dashed #95764b;background:#f9edd0}
+.document-translate,.document-local,.document-beer,.document-landmark,.document-photo,.document-flag,.document-menu,.document-receipt{background:#f5e6bd}
+.clue-stage .found-object{min-height:0;align-self:center}.clue-stage .handwritten{margin:18px 0 12px;line-height:1.4;font-size:clamp(19px,2.1vw,25px)}
+.recipe-record{background:#fff7df;border:1px solid #ac8c5b;padding:14px;box-shadow:2px 3px #92754c33;text-align:left}
+.recipe-record>div:not(.object-label){padding:8px 0;border-bottom:1px dashed #bda67b;display:grid;grid-template-columns:95px 1fr;gap:8px}
+.recipe-record .object-label{margin-bottom:8px}.recipe-record b{font:700 13px Arial;color:#884128}
+.pizza-traits{display:grid;gap:5px;font-size:14px;margin-top:7px;font-weight:normal}.pizza-traits strong{font-size:12px;color:#49606a}.pizza-option>b{display:block;font:bold 18px Georgia}.pizza-option{padding:12px!important}.ingredient-tag.active{background:#d6e5c2;border-color:#37633c;font-weight:bold}
+@media(max-width:720px){.local-photo.compact-visual img{height:125px}.pizza-traits{font-size:14px}.clue-stage .handwritten{font-size:20px}.source-credit{font-size:11px}}
+.shape-sketch{display:flex;align-items:center;gap:10px;padding:9px 12px;background:#f6e8c6;border:1px dashed #b2a078;margin:4px 0;color:#604d32}.shape-sketch small{font:11px Arial;font-weight:700}.shape-outline{flex:none;background:#e0bb76;border:2px solid #916a35;width:58px;height:58px;box-shadow:inset 0 0 0 4px #f3dba2}.shape-outline.round{border-radius:50%}.shape-outline.wedge{clip-path:polygon(50% 0,100% 100%,0 100%);background:#c69852;box-shadow:inset 0 0 0 6px #f1d299}.shape-outline.rectangle{width:86px;height:44px;border-radius:5px}.shape-outline.square{width:45px;height:45px}.shape-outline.boat{width:90px;height:35px;border-radius:100% 12% 100% 12%;transform:rotate(-8deg)}.shape-outline.oval{width:75px;height:46px;border-radius:50%}.shape-outline.strip{width:90px;height:24px;border-radius:6px}.pizza-choice-card .shape-sketch{margin:0}

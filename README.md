@@ -1,36 +1,19 @@
-# Where in the World is Christa with Her Pizza? — v15 Visual Investigation Edition
+# Where in the World is Christa with Her Pizza? — v16
+## Curated Visual Investigation Edition
 
-## Upgrade the existing GitHub Pages game (recommended)
+This is a targeted replacement for the existing v15 GitHub Pages website. It keeps the original illustrated Christa, the title artwork, the passport, scoring history, five difficulties, kids/adult modes, state abbreviations, spelling correction for kids, Taproom (adult only), retries, persistence and the global leaderboard. It replaces the clue library with 30 curated case files and 101 credited local image assets. Four pizza styles use a documented kitchen record rather than an unverified food photograph. Maps and other records are explicitly evidence notes, not pretend photographs. Junior pizza options use simple shape diagrams and real recipe traits. Photos are embedded in photos.js, so no new asset folder is necessary.
 
-Your working Supabase connection is not included in this package, so there is no risk of accidentally replacing it with a blank configuration. Keep your existing repository, deployment branch and URL.
+## Upgrade your existing GitHub Pages site
+1. Extract Pizza-Challenge-v16.zip on your computer. Open the extracted Pizza-Challenge-v16 folder.
+2. Go to your existing repository https://github.com/TheChoolulu/Pizza-Challenge and make sure the branch is main. Click Code.
+3. Choose Add file > Upload files. Drag these six files directly into the upload area: index.html, app.js, data.js, styles.css, visuals.js, photos.js. In addition, upload README.md and PHOTO-CREDITS.md if you wish to keep the updated documentation and source credit index in the repository (the game also has inline photo credits).
+4. Click Commit changes, and confirm if prompted. Do not delete or replace assets, leaderboard-config.js, or change Supabase.
+5. In Actions, wait for the newest pages build and deployment to display a green check.
+6. Open https://thechoolulu.github.io/Pizza-Challenge/ and refresh. A normal reload is fine. If the old edition is cached, use Ctrl+F5 (Windows) or Cmd+Shift+R (Mac).
 
-1. Extract Pizza-Challenge-v15.zip and open the Pizza-Challenge-v15 folder.
-2. In GitHub, open TheChoolulu/Pizza-Challenge, select Code and main.
-3. Choose Add file > Upload files.
-4. Select these five files individually from the top level of the extracted folder:
-   - index.html
-   - app.js
-   - styles.css
-   - visuals.js (NEW — essential for the visual evidence)
-   - README.md
-5. Commit directly to main, e.g. “Version 15 — Visual Investigation Edition.”
-6. In Actions, wait for the latest pages build and deployment to display a green check.
-7. Open https://thechoolulu.github.io/Pizza-Challenge/ and start a new mission to test all features. A previously saved game can also resume; its pre-v15 point total will be carried forward rather than reconstructing old itemized scoring.
+The v16 storage key is new because previous saved routes have a different case schema: begin a new mission after upgrading. Refreshing thereafter resumes your v16 progress. Previous database scores remain untouched.
 
-Do not upload the ZIP, enclosing folder, assets folder, data.js (unchanged), setup-reference folder, or any new Supabase configuration. Your existing leaderboard-config.js and database remain in place. The historical scores remain; v15 changes penalties/bonuses, so scores across versions are not strictly comparable.
+The case set is intentionally smaller than v15 to prioritize coherent clues. Recent case selections are remembered on the same browser, reducing immediate repeats. The shipped photos use the source attribution at each photograph (source filenames may reveal answers, so credits are collapsed). The game is still a static GitHub Pages application and client-submitted scores are not cheat-proof.
 
-## Features
-
-- 80 destinations with two curated landmark subjects each; photos are requested on demand from Wikimedia via the free-image PageImages and Commons metadata APIs. Only images with a recognized free license and file metadata are displayed. Credits link to the source and may reveal the clue; users can enlarge photos. Images are not bundled and may be unavailable due to network restrictions, missing thumbnails or license checks. Meaningful symbol/field-note fallbacks remain playable. Internet connection is needed for photos.
-- Flag and currency evidence, short Kids Mode clue notes, a flag recognition challenge and an optional Kids Mode landmark match with one-time bonuses, photo inspection, and food photos where a suitable article has been mapped. Other dishes have clearly labeled illustrated ingredient evidence derived from the existing clues. Currency codes are available for all 80 locations; banknote imagery is not available for every currency. Photos from an article about a dish family may be representative rather than an exact local recipe.
-- Reopen evidence for free; select location clues for the evidence-theory bonus. The final destination requires three distinct location evidence sources.
-- Persistent score, funds and pursuit meters; signed point/fund/pursuit changes and detailed score history. Children lose up to 25 points on destination errors, 15 on pizza errors, and 10 on code errors; score never goes below zero. Adult penalties are greater. Single-use assistance costs are displayed; review past assistance without paying again.
-- Dedicated encouraging retry screens, partial location feedback, close-spelling correction for Kids Mode, stable multiple-choice answers with incorrect options disabled, and retry saving.
-- Correct-location and pizza reveals, original passport art/stamps, printable score history; existing avatar and photo features.
-- Shared leaderboard filters for mode, difficulty, mission length and last 30 days. Existing database schema and records are preserved. A submitted score is not independently verified; public agent nicknames and statistics are visible to other players. Do not use real names for children.
-
-## First-time installation only
-If installing in a new repository, upload all top-level game files, data.js and all assets in their existing assets folder. Copy setup-reference/leaderboard-config.example.js to leaderboard-config.js and configure it with your public Supabase Project URL and publishable key. Run setup-reference/leaderboard.sql in a new Supabase project only. Never use secret or service-role keys. This SQL includes the parenthesis correction made during v14 setup.
-
-## Testing
-JavaScript syntax and simulated DOM game-flow tests passed. All 80 visual entries have been checked for coverage, not independently verified as delivered photographs. Live browser rendering, external photo responses, and your actual Supabase connection still require deployment testing. No database change is necessary for an existing v14 installation.
+## Checks
+Static JS syntax, 30 cities × 5 difficulties × 2 modes, 3,150 action combinations, and 300 simulated case flows checked. Full real-browser visual and live Supabase deployment remain to be verified on the user's site.
