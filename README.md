@@ -1,18 +1,36 @@
-# Where in the World is Christa with Her Pizza? — v14
+# Where in the World is Christa with Her Pizza? — v15 Visual Investigation Edition
 
-This release is based directly on v13. The opening title and browser tab use the new name, while all ten image assets are byte-for-byte unchanged. The original artwork includes old lettering, so the new title is displayed as a styled HTML overlay. Existing gameplay, case data, share-a-slice storyline, Grand Finale evidence requirement, passport, autosave key and global leaderboard are retained. The leaderboard request headers also support modern Supabase publishable keys without sending them as JWTs.
+## Upgrade the existing GitHub Pages game (recommended)
 
-## Upgrade your existing GitHub Pages site
+Your working Supabase connection is not included in this package, so there is no risk of accidentally replacing it with a blank configuration. Keep your existing repository, deployment branch and URL.
 
-1. Extract Pizza-Challenge-v14.zip on your computer. Open the extracted Pizza-Challenge-v14 folder.
-2. Open your existing Pizza-Challenge repository on GitHub. Select the Code tab and the same publishing branch you used before (usually main).
-3. If the leaderboard is already configured, KEEP the existing leaderboard-config.js and do not replace it with the blank template in this ZIP. The same Supabase project preserves existing global scores.
-4. Choose Add file > Upload files. Upload index.html, app.js, styles.css and data.js directly to the repository root (not the enclosing version folder). If you do not already have a configured leaderboard-config.js, upload that file too, after completing LEADERBOARD-SETUP.md or leave it blank until ready. You may also upload README.md, LEADERBOARD-SETUP.md and leaderboard.sql for reference; GitHub Pages does not execute SQL.
-5. Commit the changes. The assets folder does NOT need replacing if v13 assets are already present. Never delete it. For a first-time installation only, upload the entire contents, keeping assets in an assets subfolder.
-6. In Actions, wait for the Pages build/deployment to succeed. The existing website URL stays the same; do not rename the repository. Open the link from Settings > Pages (or use your existing link). Refresh the site; use a private/incognito tab to check the new title if your current browser has a saved mission or cached files.
+1. Extract Pizza-Challenge-v15.zip and open the Pizza-Challenge-v15 folder.
+2. In GitHub, open TheChoolulu/Pizza-Challenge, select Code and main.
+3. Choose Add file > Upload files.
+4. Select these five files individually from the top level of the extracted folder:
+   - index.html
+   - app.js
+   - styles.css
+   - visuals.js (NEW — essential for the visual evidence)
+   - README.md
+5. Commit directly to main, e.g. “Version 15 — Visual Investigation Edition.”
+6. In Actions, wait for the latest pages build and deployment to display a green check.
+7. Open https://thechoolulu.github.io/Pizza-Challenge/ and start a new mission to test all features. A previously saved game can also resume; its pre-v15 point total will be carried forward rather than reconstructing old itemized scoring.
 
-## Leaderboard
+Do not upload the ZIP, enclosing folder, assets folder, data.js (unchanged), setup-reference folder, or any new Supabase configuration. Your existing leaderboard-config.js and database remain in place. The historical scores remain; v15 changes penalties/bonuses, so scores across versions are not strictly comparable.
 
-GitHub Pages cannot store shared scores by itself. If not yet connected, follow LEADERBOARD-SETUP.md to configure Supabase. The game remains playable with an unconfigured leaderboard, but global submission and rankings require that one-time setup. No secret API key belongs on GitHub.
+## Features
 
-For a first-time test, finish a mission, open the passport, select View Leaderboard, submit an agent nickname and score with the Submit My Completed Mission button, then check rankings from a different browser/device. The leaderboard is optional for gameplay.
+- 80 destinations with two curated landmark subjects each; photos are requested on demand from Wikimedia via the free-image PageImages and Commons metadata APIs. Only images with a recognized free license and file metadata are displayed. Credits link to the source and may reveal the clue; users can enlarge photos. Images are not bundled and may be unavailable due to network restrictions, missing thumbnails or license checks. Meaningful symbol/field-note fallbacks remain playable. Internet connection is needed for photos.
+- Flag and currency evidence, short Kids Mode clue notes, a flag recognition challenge and an optional Kids Mode landmark match with one-time bonuses, photo inspection, and food photos where a suitable article has been mapped. Other dishes have clearly labeled illustrated ingredient evidence derived from the existing clues. Currency codes are available for all 80 locations; banknote imagery is not available for every currency. Photos from an article about a dish family may be representative rather than an exact local recipe.
+- Reopen evidence for free; select location clues for the evidence-theory bonus. The final destination requires three distinct location evidence sources.
+- Persistent score, funds and pursuit meters; signed point/fund/pursuit changes and detailed score history. Children lose up to 25 points on destination errors, 15 on pizza errors, and 10 on code errors; score never goes below zero. Adult penalties are greater. Single-use assistance costs are displayed; review past assistance without paying again.
+- Dedicated encouraging retry screens, partial location feedback, close-spelling correction for Kids Mode, stable multiple-choice answers with incorrect options disabled, and retry saving.
+- Correct-location and pizza reveals, original passport art/stamps, printable score history; existing avatar and photo features.
+- Shared leaderboard filters for mode, difficulty, mission length and last 30 days. Existing database schema and records are preserved. A submitted score is not independently verified; public agent nicknames and statistics are visible to other players. Do not use real names for children.
+
+## First-time installation only
+If installing in a new repository, upload all top-level game files, data.js and all assets in their existing assets folder. Copy setup-reference/leaderboard-config.example.js to leaderboard-config.js and configure it with your public Supabase Project URL and publishable key. Run setup-reference/leaderboard.sql in a new Supabase project only. Never use secret or service-role keys. This SQL includes the parenthesis correction made during v14 setup.
+
+## Testing
+JavaScript syntax and simulated DOM game-flow tests passed. All 80 visual entries have been checked for coverage, not independently verified as delivered photographs. Live browser rendering, external photo responses, and your actual Supabase connection still require deployment testing. No database change is necessary for an existing v14 installation.

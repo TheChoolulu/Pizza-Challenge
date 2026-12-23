@@ -49,3 +49,34 @@ html[data-device="phone"] .scene{padding:6px}html[data-device="phone"] .case-des
  .title-poster .title-actions .btn{font-size:16px;padding:10px;height:auto;min-height:44px}
  .title-poster .chase-tagline{left:17%;top:64.1%;width:33%;height:24.5%;display:flex;flex-direction:column;justify-content:center;text-align:center;font-size:2.65cqw;padding:.9cqw;transform:rotate(-4deg);background:#f4e3bf;border:1px solid #a78d64;}
 }
+
+/* v15 visual investigation edition */
+.v15-hud{background:#11394e;color:#fff;border:2px solid #bca069;border-radius:10px;padding:12px;margin-bottom:12px;box-shadow:0 4px 14px #102b3940}
+.score-totals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;text-align:center}
+.score-totals>div{border:1px solid #b7a37b70;border-radius:5px;padding:8px;min-width:0}
+.score-totals small{display:block;font:700 11px Arial;text-transform:uppercase;letter-spacing:.06em}
+.score-totals b{display:block;font:bold clamp(18px,3vw,28px) Georgia;line-height:1.3}
+.v15-hud .lead-track{height:8px;margin-top:3px}.last-score{margin-top:7px;padding:6px 8px;background:#f8edce;color:#12374b;border-radius:4px;text-align:center;font:bold 14px Arial}
+.gain{color:#176429!important}.loss{color:#a42e24!important}.v15-hud .score-history{color:#f6e7c0}.score-history summary{cursor:pointer;font:bold 13px Arial;padding:8px 0}.history-list{max-height:260px;overflow:auto;background:#fff7df;color:#182f3b;padding:6px 10px;border-radius:5px}.history-list>div{display:flex;justify-content:space-between;gap:10px;border-bottom:1px dashed #c3ad85;padding:7px 0;font:14px Georgia}.history-list b{white-space:nowrap}
+.visual-evidence{margin:12px 0;padding:9px;background:#fdf7e6;border:1px solid #bca77a;box-shadow:2px 4px 8px #483b2833;color:#17364a;text-align:center;border-radius:3px;min-width:0}
+.visual-evidence img{width:100%;height:clamp(170px,32vw,360px);object-fit:contain;background:#172f3a;display:block}.visual-evidence img[hidden],.visual-evidence figcaption[hidden],.visual-placeholder[hidden]{display:none!important}
+.visual-evidence[data-kind="flag"] img{background:#f5ecd3;object-fit:contain}
+.visual-evidence.zoomed img{height:auto;max-height:none}.visual-evidence figcaption{font:11px Arial;color:#315163;padding-top:8px;overflow-wrap:anywhere}.visual-evidence figcaption a{color:#244b61;text-decoration:underline}
+.visual-zoom,.reopen-evidence{background:#f5e8c8;border:1px solid #a99368;color:#17364a;border-radius:4px;padding:8px;font:bold 13px Arial;margin:3px}
+.visual-placeholder{min-height:120px;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:12px;gap:6px;background:linear-gradient(130deg,#f3e4be,#fff5dc)}
+.visual-symbol,.pizza-diagram{font-size:clamp(45px,9vw,100px);line-height:1.2}
+.compact-visual img{height:160px}.compact-visual .visual-placeholder{min-height:75px}.compact-visual .visual-symbol,.compact-visual .pizza-diagram{font-size:45px}
+.ingredient-icons{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}.ingredient-icons span{background:#fff8e7;padding:5px 8px;border:1px solid #c6ad80;border-radius:4px;font:bold 13px Arial}
+.evidence-entry{margin:8px 0;padding-bottom:5px;border-bottom:1px dashed #b09b77}.evidence-entry .evidence-slip{width:100%}
+.flag-game{padding:10px;border:2px dashed #b79b65;background:#fff3d7;margin:8px 0}.flag-choice{display:block;width:100%;margin:5px 0}
+.pizza-choice-card{display:flex;flex-direction:column;min-width:0}.pizza-choice-card .visual-evidence{margin:3px}.pizza-choice-card .pizza-option{width:100%;flex:1}.pizza-option:disabled,.location-card:disabled,.assist:disabled,.flag-choice:disabled{opacity:.45;text-decoration:line-through;cursor:not-allowed}
+.feedback-card{max-width:850px;margin:24px auto}.feedback-grid{display:grid;grid-template-columns:minmax(180px,.8fr) 1.2fr;gap:20px;align-items:center}.feedback-agent{width:100%;max-height:380px;object-fit:cover;border:8px solid #fff6e1;box-shadow:0 5px 15px #0003;transform:rotate(-2deg)}.feedback-cost{font:bold 18px Arial;padding:10px;border:1px solid #bda07a;background:#fff4d9}.feedback-grid .btn{margin:4px}
+.score-summary{width:100%;max-width:1040px;margin:20px auto}.score-summary .history-list{max-height:none}
+.lb-filters{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0}.lb-filters label{font:bold 12px Arial}.lb-filters select{display:block;width:100%;padding:8px;border:1px solid #987e55;border-radius:4px;background:#fff8e1;color:#15394b}
+.puzzle-choice{display:block;margin:10px 0}.visa-page .passport-summary{position:relative;left:auto;right:auto;bottom:auto;margin:12px 0}.passport-page .passport-machine{position:relative;left:auto;right:auto;bottom:auto;margin-top:20px}
+@media(max-width:720px){.score-totals{grid-template-columns:repeat(2,1fr)}.v15-hud{padding:7px}.score-totals>div{padding:5px}.feedback-grid{grid-template-columns:1fr}.feedback-agent{max-height:190px;object-position:center 35%;transform:none}.feedback-grid .btn{width:100%;margin:5px 0}.lb-filters{grid-template-columns:1fr 1fr}.visual-evidence{margin:8px 0}.history-list>div{font-size:12px}.pizza-choice-card .compact-visual img{height:125px}}
+@media print{.score-summary{break-before:page}.history-list{max-height:none}.passport-page{min-height:0}.visa-stamps{gap:15px}.visual-credit{display:none}}
+.photo-choice{display:block;width:100%;margin:5px 0}.lb-table tr.matching-score td{background:#e1ebca;border-top:2px solid #417640;border-bottom:2px solid #417640}
+@keyframes scorePulse{from{transform:translateY(3px);opacity:.55}to{transform:translateY(0);opacity:1}}
+.last-score{animation:scorePulse .28s ease-out}
+@media(prefers-reduced-motion:reduce){.last-score{animation:none}}
