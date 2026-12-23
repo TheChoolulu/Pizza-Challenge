@@ -27,3 +27,25 @@ html[data-device="phone"] .scene{padding:6px}html[data-device="phone"] .case-des
 /* v12: chase story + passport restoration */
 .chase-tagline{background:#f6edcfeb;border:2px solid #243b55;padding:10px 14px;margin-bottom:10px;font:16px Georgia;color:#243b55;transform:rotate(-1deg);box-shadow:2px 3px 0 #0002}.briefing-grid{display:grid;grid-template-columns:minmax(240px,38%) 1fr;gap:28px;align-items:center}.briefing-grid img{width:100%;max-height:480px;object-fit:cover;object-position:center;border:8px solid #f8f0d6;box-shadow:0 5px 18px #0004;transform:rotate(-2deg)}.chase-callout{font:700 20px Georgia;background:#f4e6b9;padding:15px;border-left:5px solid #a43228}.visa-page{background:linear-gradient(#f5eccfd9,#efe2bad9),radial-gradient(circle at 25% 20%,#6e8c8e20 0 2px,transparent 3px),repeating-linear-gradient(35deg,transparent 0 22px,#31525d0c 23px 24px)}.visa-stamp{filter:contrast(.92);text-shadow:.25px .25px currentColor;box-shadow:none}.visa-stamp:nth-child(2n){transform:translateY(7px) rotate(var(--tilt,4deg))}.visa-stamp:nth-child(3n){transform:translateX(-8px) rotate(var(--tilt,-5deg))}.visa-stamp:before{border-width:1.5px}.visa-stamp:after{border-style:dotted}.visa-stamp .stamp-arrival{letter-spacing:.04em}.passport-summary{background:#f5eccfdd;z-index:2}
 @media(max-width:720px){.briefing-grid{grid-template-columns:1fr}.briefing-grid img{max-height:260px}.chase-tagline{font-size:13px}.passport-summary{position:relative;left:auto;right:auto;bottom:auto;margin-top:20px}.visa-page{padding-bottom:25px}}
+
+/* v13 leaderboard */
+.lb-table-wrap{overflow-x:auto;max-width:100%;border:2px solid #bca984;border-radius:8px;background:#fffdf4}.lb-table{width:100%;border-collapse:collapse;min-width:570px}.lb-table th,.lb-table td{padding:12px 10px;text-align:left;border-bottom:1px solid #dfd5bc}.lb-table th{background:#173c50;color:white}.lb-table tr:nth-child(even){background:#f8f0dd}@media(max-width:700px){.lb-table th,.lb-table td{padding:9px 7px;font-size:12px}}
+
+/* v14: title lettering overlay; all original image assets remain untouched. */
+.title-v7{min-height:100vh;overflow:hidden;display:grid;place-items:center}
+.title-poster{position:relative;width:100%;aspect-ratio:1672 / 941;container-type:inline-size}
+.title-poster .title-art{width:100%;height:100%;object-fit:contain;object-position:center}
+.game-name{position:absolute;z-index:1;left:13.15%;top:18.1%;width:37.8%;height:36%;margin:0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:.15cqw;padding:.6cqw .4cqw;transform:rotate(-5deg);color:#0d3349;background:radial-gradient(ellipse at 16% 18%,#fff5ce80,transparent 55%),repeating-linear-gradient(2deg,#f2dfb9 0 2px,#f4e1bb 2px 4px);box-shadow:0 0 .65cqw .4cqw #f1dfb8;line-height:.95;text-align:center;white-space:nowrap;font-weight:900}
+.game-name-intro{font-size:3.05cqw;letter-spacing:-.05cqw}
+.game-name-christa{font-size:8.5cqw;color:#a21d19;letter-spacing:-.25cqw}
+.game-name-pizza{font-size:4.1cqw;letter-spacing:-.12cqw}
+.title-poster .title-actions{left:17.4%;top:65%;bottom:auto;right:auto;width:32%;gap:.65cqw;z-index:2;transform:rotate(-3deg)}
+.title-poster .chase-tagline{position:absolute;z-index:2;left:16%;top:55%;width:34%;font-size:1.55cqw;line-height:1.15;margin:0;padding:.55cqw .75cqw;transform:rotate(-3deg)}
+.title-poster .title-actions .btn{font-size:2cqw;padding:.65cqw;min-height:0;height:5.55cqw}
+@media(max-width:720px){
+ .title-v7{align-content:center;min-height:100svh;padding-bottom:20px}
+ .title-poster{margin-bottom:116px}
+ .title-poster .title-actions{top:100%;left:7%;right:7%;width:auto;gap:8px;transform:none;padding-top:10px}
+ .title-poster .title-actions .btn{font-size:16px;padding:10px;height:auto;min-height:44px}
+ .title-poster .chase-tagline{left:17%;top:64.1%;width:33%;height:24.5%;display:flex;flex-direction:column;justify-content:center;text-align:center;font-size:2.65cqw;padding:.9cqw;transform:rotate(-4deg);background:#f4e3bf;border:1px solid #a78d64;}
+}
