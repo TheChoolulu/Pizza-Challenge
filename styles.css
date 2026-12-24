@@ -115,3 +115,12 @@ html[data-device="phone"] .scene{padding:6px}html[data-device="phone"] .case-des
 .assist.specific{border-color:#2c6a46;background:#e3ebce}
 .case-sidebar .lead-file{grid-column:1/-1}
 @media(max-width:720px){.deduction-methods .btn{flex:1 1 100%;font-size:14px}.city-profile-grid{grid-template-columns:1fr}.city-profile-grid .location-card{min-height:72px}.case-sidebar #specificHint{grid-column:1/-1}.case-sidebar .lead-file p{display:block}.city-profile-grid small{font-size:15px}}
+
+/* v18 stage-aware dossier and accessible evidence documents */
+.phase-progress{display:flex;align-items:center;gap:10px;margin-top:9px;padding:7px;background:#f3e8cd;border-radius:4px;color:#133b46}
+.phase{display:flex;flex-direction:column;flex:1;gap:3px;padding:8px 10px;border:1px solid #b7a785;border-radius:3px;text-align:center;font-size:15px}
+.phase small{font-size:11px}.phase.now{background:#24633a;color:#fff;border-color:#24633a}.phase.done{background:#dae8cb;color:#265b37}.phase.next{background:#e7dbc0;color:#6b624e}.phase-arrow{font-size:21px;font-weight:bold}
+.mission-steps{background:#f6edcf;border:1px solid #b8a276;padding:13px 16px;margin:15px 0;font-size:16px;line-height:1.45;color:#253e34}.mission-steps ol{padding-left:21px;margin:7px 0}.mission-steps p{margin:5px 0}
+.bonus-choice{display:flex;flex-direction:column;gap:9px;margin:14px 0}.bonus-choice .btn{min-height:48px}.bonus-banner{background:#e2edc9;color:#245330;padding:8px;margin:10px 0;border-left:4px solid #327143;font-weight:bold}
+.reconstructed{padding:15px;margin:12px 0;background:#f9efd3;border:1px solid #a99057;border-radius:3px;box-shadow:1px 3px 5px #55442230;color:#173b49}.document-label{font:800 12px Arial;letter-spacing:2px;border-bottom:1px dashed #99794d;padding-bottom:7px}.doc-text{font:bold 19px Georgia;line-height:1.4;padding:12px 0}.reconstructed small{font:11px Arial;color:#65563f}.reconstructed.transit{border-style:dashed}.reconstructed.translate{background:#fff9e8}.reconstructed.beer{background:#ebddb8}.reconstructed.map{background-color:#f1e5c5;background-image:linear-gradient(90deg,#927e4133 1px,transparent 1px),linear-gradient(#927e4133 1px,transparent 1px);background-size:24px 24px}.reconstructed .doc-text{background:#f6ebcadb;padding:10px;overflow-wrap:anywhere}
+@media(max-width:720px){.phase{font-size:13px;padding:6px}.phase small{font-size:10px}.phase-progress{gap:5px}.phase-arrow{font-size:16px}.mission-steps{font-size:15px}.doc-text{font-size:17px}}

@@ -1,26 +1,26 @@
-# Where in the World is Christa with Her Pizza? — v17
-## Guided Deduction Edition
+# Where in the World is Christa with Her Pizza? — v18
+## Visual Investigation and Independent Deduction Edition
 
-A targeted update to the deployed v16 game. All 30 cases, visual assets, vintage artwork, pizza investigations, score records, passports, adult Taproom clues, autosave, and global leaderboard remain intact.
+A targeted upgrade for the existing v17 GitHub Pages deployment.
 
-### What changed
-- Junior Agent defaults to two complete location choices. Super Agent defaults to writing the country (or US state), followed by three plausible cities from that country/state. Both can switch freely between complete choice, hybrid and full write-in.
-- Agent, Special Agent and Director start with full write-in; hybrid city-choice assistance provides four candidates at a one-time cost per stop.
-- All 30 cities have a named identifying clue and three alternatives from the same country/state, with short true geographic or landmark profiles. Easier levels show the profiles by default; advanced levels unlock profiles with specific clues.
-- In Kids Mode at Junior and Super levels, two location sources automatically reveal the geographic lead; four reveal the named city identifier. Request a More Specific Clue reveals the next lead on demand in both modes, free at Junior/Super, and at a small score/pursuit cost at harder levels. The third lead unlocks hybrid city comparison if the player is using full write-in.
-- Country/state must be confirmed before hybrid city options appear. Kids' near-spelling answers prompt correction, adult answers require correct spelling, US state abbreviations are accepted, and Turkey/Türkiye are accepted.
-- City guesses rule out previously incorrect options, and the player can return to evidence without losing the confirmed region.
-- The final case still requires three independent location clues. The original v16 saved routes are upgraded on resume, and all other existing mission data stays intact.
+### What's new
+- Every one of the 30 destinations has three distinct photographs: surveillance, landmark and arrival. Real flag images and currency specimens are included for all 30; some money is historic, and labeled accordingly.
+- 48 added/replacement image records, with source credits. Two food styles (Regina and Montreal) use a shape diagram and recipe observation record rather than an unrelated photo. Ho Chi Minh City has a real preparation photograph, not a plated dish photo.
+- Rewritten child-friendly geographic, local culture, landmark, photo and transit evidence; reviewed adult clues with more useful distinctions. Geographic records and reconstructed evidence notes are intentionally labeled; these are not authentic maps, tickets or witness documents.
+- Every stop now shows two steps: find the city and country (or U.S. state), then identify the pizza. Progress updates with the game.
+- A player can choose to write the city before seeing the options for +100 points on top of the normal +350 location points. Junior can still select complete multiple-choice locations; Super can write the country/state then select a city. Higher levels can write both or request city-choice assistance. Once choices have appeared, the bonus is unavailable for that stop.
+- Kids' close spelling correction and adults' accurate write-in rules remain. U.S. state abbreviations work. Pizza remains multiple choice (2–6 options); advanced pizza choices use recipe descriptions, with names and history revealed when solved.
+- Preserves the approved Christa character art, all 30 destinations, final challenge, evidence board, adult-only Taproom, scoring history, retry screen, passport with stamps, autosave, avatars, and configured global leaderboard.
 
-### Deploy to your existing GitHub Pages site
-1. Extract Pizza-Challenge-v17.zip.
-2. Open https://github.com/TheChoolulu/Pizza-Challenge, branch main, Code tab.
-3. Add file > Upload files. Upload the five files directly from the extracted Pizza-Challenge-v17 folder: app.js, data.js, styles.css, index.html, README.md.
-4. Commit changes, then wait for the newest Pages deployment to finish successfully in Actions.
-5. Reload https://thechoolulu.github.io/Pizza-Challenge/ (Ctrl+F5 on Windows or Cmd+Shift+R on Mac if needed).
-6. Resume an existing v16 mission or start a new one. No Supabase changes needed.
+### Upload instructions — existing v17 site
+1. Extract this ZIP. Open the folder Pizza-Challenge-v18.
+2. Visit https://github.com/TheChoolulu/Pizza-Challenge and select the main branch and Code tab.
+3. Click Add file > Upload files. Upload these seven files directly from the extracted folder (not the enclosing folder): index.html, app.js, data.js, styles.css, photos.js, PHOTO-CREDITS.md, README.md.
+4. Commit changes.
+5. In Actions, wait for the newest “pages build and deployment” run to display a green check.
+6. Visit https://thechoolulu.github.io/Pizza-Challenge/ and refresh. On Windows, Ctrl+F5; on Mac, Cmd+Shift+R. Start a new mission if you want to experience v18 from the first screen. Existing v17 saved missions can resume.
 
-Do NOT replace or delete assets/, photos.js, visuals.js, PHOTO-CREDITS.md or leaderboard-config.js. The photos and artwork are unchanged, and the existing configuration preserves global scores.
+Do NOT overwrite assets/, agent-christa.png, christa-reference.jpg, visuals.js, or leaderboard-config.js. Supabase does not need to be changed. The existing leaderboard stays connected and previous scores remain; scores earned in v18 can include the new bonus, so they are not strictly comparable to scores from earlier versions.
 
 ### Test scope
-Automated JavaScript syntax and simulated state/render flows passed across 30 cities × 5 difficulty levels × 2 modes, including wrong region, city selection, hint progression, country spelling correction, state abbreviations, resume/migration, and correct deduction. Live browser rendering and the actual GitHub Pages/Supabase deployment were not verified here.
+Automated syntax, image decoding/reference validation and simulated JavaScript state/render tests across all 30 cities, five difficulty levels and two modes passed. The checks covered evidence, wrong region/city/pizza, hints, scoring, independent deduction bonus and no double award, correction, abbreviations, save/resume, and three-stop missions through passport. Full real-browser layout, printing and live Supabase score submission are not independently verified. No bugs were detected in the tests performed; no software release can be guaranteed bug-free.

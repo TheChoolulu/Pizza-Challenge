@@ -1,109 +1,188 @@
-# V16 image credits
-The included images were retrieved from Wikimedia Commons and resized to JPEG for bundling. Each source page supplies original attribution and license details. The credit disclosure in the game is collapsed to avoid revealing the solution. The following is a complete offline credit index.
+# v18 Visual Investigation image credits
 
-- Bex Walton  from London, England — [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) — [original source](https://commons.wikimedia.org/wiki/File:Neapolitan_pizza_at_Trappica_(48701940197).jpg) — resized JPEG
-- See below. — [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Flag_of_Italy.svg) — resized JPEG
-- Bericht — [CC0](https://creativecommons.org/publicdomain/zero/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Euro_banknotes,_Europa_series.png) — resized JPEG
-- AskALotl — [CC0](https://creativecommons.org/publicdomain/zero/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Front_view_of_Statue_of_Liberty_(cropped).jpg) — resized JPEG
-- Christian David — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach,_New_York.jpg) — resized JPEG
-- Hungrydudes — [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) — [original source](https://commons.wikimedia.org/wiki/File:NYPizzaPie.jpg) — resized JPEG
-- Vector file created by  Dbenbenn ,  Zscout370 ,  Jacobolus ,  Indolences , and  Technion . — [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_(DDD-F-416E_specifications).svg) — resized JPEG
-- US Federal Reserve — [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:USDnotesNew.png) — resized JPEG
-- Luis Santos — [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) — [original source](https://commons.wikimedia.org/wiki/File:Panorama_Obelisco_de_Buenos_Aires_2019.jpg) — resized JPEG
-- Lars Curfs  ( Grashoofd ) — [CC BY-SA 3.0 nl](https://creativecommons.org/licenses/by-sa/3.0/nl/) — [original source](https://commons.wikimedia.org/wiki/File:Casa_Rosada_exterior_from_Plaza_de_Mayo.JPG) — resized JPEG
-- Neo139 — [CC0](https://creativecommons.org/publicdomain/zero/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Banchero03.jpg) — resized JPEG
-- Manuel Belgrano — [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Flag_of_Argentina.svg) — resized JPEG
-- Crisco 1492 — [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Renaissance_Center,_Detroit,_Michigan_from_S_2014-12-07.jpg) — resized JPEG
-- WMrapids — [CC0](https://creativecommons.org/publicdomain/zero/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Michigan_Central_Station_2026.jpg) — resized JPEG
-- CarbertWiki — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Detroit_Style_Pizza_in_Lloyds_Detroit_Style_Pan.png) — resized JPEG
-- NikonZ7II — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Trevi_Fountain_-_Roma_cropped.jpg) — resized JPEG
-- FeaturedPics — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg) — resized JPEG
-- Shoebill2 — [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Pizza_al_taglio.jpg) — resized JPEG
-- Pom'  from France, European Union — [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) — [original source](https://commons.wikimedia.org/wiki/File:Chicago,_Illinois,_USA_(49220815313).jpg) — resized JPEG
-- ajay_suresh — [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) — [original source](https://commons.wikimedia.org/wiki/File:Chicago_Riverwalk_(51556708640).jpg) — resized JPEG
-- Victorgrigas — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) — [original source](https://commons.wikimedia.org/wiki/File:Deep_Dish_Pizza.jpg) — resized JPEG
-- Antony-22 — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Ambassador_Bridge_2025a.jpg) — resized JPEG
-- Bingobangobaby — [CC0](https://creativecommons.org/publicdomain/zero/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Windsor-Style_Pizza.jpg) — resized JPEG
-- Original:   George F. G. Stanley 
- 
- Modified by:  The original uploader was  Illegitimate Barrister  at   Wikimedia Commons .  The current SVG encoding is a rewrite performed by  MapGrid . — [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Flag_of_Canada_(Pantone).svg) — resized JPEG
-- Bank of Canada — [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Obverse_of_$20_banknote,_Canada_1937_Series.jpg) — resized JPEG
-- ArildV — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Stockholms_stadshus_February_2026_02.jpg) — resized JPEG
-- Arild Vågen — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Gamla_stan_September_2014_01.jpg) — resized JPEG
-- Gunnar Creutz — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) — [original source](https://commons.wikimedia.org/wiki/File:Familjepizza_med_kebab_i_Hillerstorp_4493.jpg) — resized JPEG
-- Jon Harald Søby  and others. — [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Flag_of_Sweden.svg) — resized JPEG
-- Sannidhishetty — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Turkish_Pide.jpg) — resized JPEG
-- David Benbennick  (original author) — [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Flag_of_Turkey.svg) — resized JPEG
-- Randam — [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Turkish_Lira_Series_Banknotes_(Modern).png) — resized JPEG
-- Diliff — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) — [original source](https://commons.wikimedia.org/wiki/File:Strasbourg_Cathedral_Exterior_-_Diliff.jpg) — resized JPEG
-- Photo Claude TRUONG-NGOC — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) — [original source](https://commons.wikimedia.org/wiki/File:Strasbourg_Petite-France_place_Benjamin-Zix_septembre_2015.jpg) — resized JPEG
-- Brücke-Osteuropa — [CC0](https://creativecommons.org/publicdomain/zero/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Els%C3%A4sser_Flammkuchen_in_Strasbourg_1.JPG) — resized JPEG
-- Original:   Unknown   Vector:     SKopp — [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Flag_of_France.svg) — resized JPEG
-- Syrcsemark  at  English Wikipedia .
- 
-Later version was uploaded by  CampTenDMS  at  en.wikipedia . — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) — [original source](https://commons.wikimedia.org/wiki/File:NewHavenCT_Green.jpg) — resized JPEG
-- ZhengZhou — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:White_Clam_Pizza.jpg) — resized JPEG
-- St_Louis_night_expblend.jpg :  Daniel Schwen  
- derivative work:   ←   fetch    comms — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) — [original source](https://commons.wikimedia.org/wiki/File:St_Louis_night_expblend_cropped.jpg) — resized JPEG
-- Antony-22 — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Eads_Bridge_2025a.jpg) — resized JPEG
-- Dale Cruse  from San Francisco, CA, USA — [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) — [original source](https://commons.wikimedia.org/wiki/File:St_Louis_Missouri_pizza_in_cardboard_box.jpg) — resized JPEG
-- Rdsmith4 — [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/) — [original source](https://commons.wikimedia.org/wiki/File:Independence_Hall.jpg) — resized JPEG
-- Toniklemm — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Philadelphia_city_hall.jpg) — resized JPEG
-- Frank DuRoss Jr. a.k.a.  Fduross  of  English Wikipedia — [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/) — [original source](https://commons.wikimedia.org/wiki/File:TomatoPie.jpg) — resized JPEG
-- Beyond My Ken — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:2021_Rhode_Island_State_House_from_east.jpg) — resized JPEG
-- xiquinhosilva — [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) — [original source](https://commons.wikimedia.org/wiki/File:Providence_River_from_the_Crawford_Street_Bridge.jpg) — resized JPEG
-- Famartin — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:2023-09-04_13_02_10_View_northwest_towards_the_Trenton_Makes_Bridge_from_the_east_bank_of_the_Delaware_River_at_low_tide_in_Trenton,_Mercer_County,_New_Jersey.jpg) — resized JPEG
-- ajay_suresh — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:New_Jersey_State_House_-_2_(55141979306).jpg) — resized JPEG
-- bnilsen  from Nashville, USA — [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) — [original source](https://commons.wikimedia.org/wiki/File:Sausage_%26_Mushroom_Tomato_Pie_(6177447823).jpg) — resized JPEG
-- xiquinhosilva — [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) — [original source](https://commons.wikimedia.org/wiki/File:View_of_Buffalo_City_Hall_(cropped).jpg) — resized JPEG
-- NOAA — [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:A1.23188.1851.LakeErie.143.250m.jpg) — resized JPEG
-- Altoid52 — [CC0](https://creativecommons.org/publicdomain/zero/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Buffalo-Style_Pizza_Slice.jpg) — resized JPEG
-- Quintin Soloviev — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Saskatchewan_Legislative_Building_-_Regina.jpg) — resized JPEG
-- Tintaggon — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) — [original source](https://commons.wikimedia.org/wiki/File:Regina_skyline_from_Wascana_Park.jpg) — resized JPEG
-- Chicoutimi — [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Le_Plateau-Mont-Royal_-_Mont-Royal.jpg) — resized JPEG
-- Diego Delso — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_Notre-Dame,_Montreal,_Canad%C3%A1,_2017-08-11,_DD_26-28_HDR.jpg) — resized JPEG
-- Julian Lupyan — [CC0](https://creativecommons.org/publicdomain/zero/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Palermo_Cathedral_Facade.jpg) — resized JPEG
-- Holger Uwe Schmitt — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:16._Mai_1897_An_diesem_Tag_wurde_die_Oper_von_Palermo_er%C3%B6ffnet._02.jpg) — resized JPEG
-- Rino Porrovecchio — [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) — [original source](https://commons.wikimedia.org/wiki/File:Sfincione_palermitano.jpg) — resized JPEG
-- Holger Uwe Schmitt — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:%22Die_Basilika_San_Nicola_ist_auch_heute_noch_ein_bedeutendes_Pilgerziel%22_01.jpg) — resized JPEG
-- Benjamin Smith — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Bari_-_Lungomare_Imperatore_Augusto_%26_Mare.jpg) — resized JPEG
-- Simona.IT — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Focaccia_Barese.jpg) — resized JPEG
-- Gunnar Klack — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:2026-06-10-Mole-Antonelliana.jpg) — resized JPEG
-- Lurens — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Palazzo_Madama,_Torino_crop.jpg) — resized JPEG
-- Marco Gilardetti — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Pizza_al_tegamino.jpg) — resized JPEG
-- Daderot — [CC0](https://creativecommons.org/publicdomain/zero/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Aerial_view_-_Harbour_of_Genoa,_Italy_-_DSC01156.JPG) — resized JPEG
-- Carlo grifone — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Genova,_A_Lanterna.jpg) — resized JPEG
-- Wikipedius — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) — [original source](https://commons.wikimedia.org/wiki/File:Focaccia_genovese.JPG) — resized JPEG
-- Alexxx1979 — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Tbilisi_IMG_8846_1920.jpg) — resized JPEG
-- Tetiana Stepanets — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Adjarian_khachapuri_in_Tbilisi_-_March_2023.jpg) — resized JPEG
-- State Council of Heraldry — [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:National_Flag_of_Georgia.jpg) — resized JPEG
-- საქართველოს ეროვნული ბანკი (National Bank of Georgia) — [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:20_lari._Georgia,_2016_a.png) — resized JPEG
-- Oussama Tahmaz — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Beirut-Rouche_rock_view1.jpg) — resized JPEG
-- NicolasGaron — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Mohammad_Al-Amin_Mosque_during_2019_Lebanese_revolution.jpg) — resized JPEG
-- Elie.ghob — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Zaatar_Mankousheh.jpg) — resized JPEG
-- Henri Pharaon — [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Flag_of_Lebanon.svg) — resized JPEG
-- KennyOMG — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Pyramids_of_the_Giza_Necropolis.jpg) — resized JPEG
-- Jorge Láscar  from Melbourne, Australia — [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) — [original source](https://commons.wikimedia.org/wiki/File:Cairo_Tower_(14795997855).jpg) — resized JPEG
-- Mohamed Ouda — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Egyptian-food-16.jpg) — resized JPEG
-- ErrrrrWhat — [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Flag_of_Egypt.svg) — resized JPEG
-- Szajci — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) — [original source](https://commons.wikimedia.org/wiki/File:EGP_200_Pounds_Apr_2007_(Back).jpg) — resized JPEG
-- The original uploader was  Bobak  at  English Wikipedia . — [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/) — [original source](https://commons.wikimedia.org/wiki/File:SantoDomingo12-05Oaxaca109.jpg) — resized JPEG
-- nsaum75       !Dígame¡ ‎ — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) — [original source](https://commons.wikimedia.org/wiki/File:Monte_Alban_West_Side_Platform.jpg) — resized JPEG
-- The original uploader was  Bobak  at  English Wikipedia . — [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/) — [original source](https://commons.wikimedia.org/wiki/File:Tlayuda12-05oaxaca013x.jpg) — resized JPEG
-- Omar Alejandro Covarrubias Neri  , 9 April 2006.   Based on the 1968 arms by Francisco Eppens Helguera and Juan Manuel Gabino Villascán. — [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Flag_of_Mexico.svg) — resized JPEG
-- 3602kiva — [CC0](https://creativecommons.org/publicdomain/zero/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:CollineDuChateau_NiceFrance2022.png) — resized JPEG
-- Myrabella — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) — [original source](https://commons.wikimedia.org/wiki/File:Cathedrale_Sainte-Reparate_Nice.jpg) — resized JPEG
-- Cdg83 — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Pissaladi%C3%A8re.jpg) — resized JPEG
-- ProtoplasmaKid — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Fachada_de_la_Sagrada_Familia_-_2026_-_a.jpg) — resized JPEG
-- essetefano — [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) — [original source](https://commons.wikimedia.org/wiki/File:Parc_guell_-_panoramio.jpg) — resized JPEG
-- See original file — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) — [original source](https://commons.wikimedia.org/wiki/File:Coques.JPG) — resized JPEG
-- RelShot 263 ,  Echando una mano ; earlier version was Pedro A. Gracia Fajardo, escudo de  Manual de Imagen Institucional de la Administración General del Estado — [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Flag_of_Spain.svg) — resized JPEG
-- Monika Towiańska — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Wawel_(4).jpg) — resized JPEG
-- Zygmunt Put — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Church_of_Our_Lady_Assumed_into_Heaven,_5_Mariacki_square,_Old_Town,_Krak%C3%B3w,_Poland.jpg) — resized JPEG
-- MichalPL — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Polish_zapiekanka,_June_2021.jpg) — resized JPEG
-- See below. — [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Flag_of_Poland.svg) — resized JPEG
-- Kevin Rutherford — [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) — [original source](https://commons.wikimedia.org/wiki/File:Saigon_Central_Post_Office_(52681461470).jpg) — resized JPEG
-- Diego Delso — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) — [original source](https://commons.wikimedia.org/wiki/File:Ben_Thanh,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_01.JPG) — resized JPEG
-- See   File history   below for details. — [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Flag_of_Vietnam.svg) — resized JPEG
-- PaestumPaestum — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Castel_dell%27_Ovo.jpg) — resized JPEG
-- Adli Wahid — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) — [original source](https://commons.wikimedia.org/wiki/File:Hagia_Sophia_(228968325).jpeg) — resized JPEG
+Photographs and specimens from Wikimedia Commons. Resized JPEG copies are bundled in photos.js for dependable offline image loading. Source links are collapsed in the game so they do not automatically reveal an answer. Some currency specimens are historical; the game labels these as such. Two regional food styles use kitchen observation records instead of unverified photos.
+
+## Credits by image
+
+- img2.jpg: Bex Walton  from London, England — [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) — [original source](https://commons.wikimedia.org/wiki/File:Neapolitan_pizza_at_Trappica_(48701940197).jpg) — resized JPEG
+- img3.jpg: See below. — [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Flag_of_Italy.svg) — resized JPEG
+- img4.jpg: Bericht — [CC0](https://creativecommons.org/publicdomain/zero/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Euro_banknotes,_Europa_series.png) — resized JPEG
+- img5.jpg: AskALotl — [CC0](https://creativecommons.org/publicdomain/zero/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Front_view_of_Statue_of_Liberty_(cropped).jpg) — resized JPEG
+- img6.jpg: Christian David — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach,_New_York.jpg) — resized JPEG
+- img7.jpg: Hungrydudes — [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) — [original source](https://commons.wikimedia.org/wiki/File:NYPizzaPie.jpg) — resized JPEG
+- img8.jpg: Vector file created by  Dbenbenn ,  Zscout370 ,  Jacobolus ,  Indolences , and  Technion . — [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_(DDD-F-416E_specifications).svg) — resized JPEG
+- img9.jpg: US Federal Reserve — [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:USDnotesNew.png) — resized JPEG
+- img10.jpg: Luis Santos — [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) — [original source](https://commons.wikimedia.org/wiki/File:Panorama_Obelisco_de_Buenos_Aires_2019.jpg) — resized JPEG
+- img11.jpg: Lars Curfs  ( Grashoofd ) — [CC BY-SA 3.0 nl](https://creativecommons.org/licenses/by-sa/3.0/nl/) — [original source](https://commons.wikimedia.org/wiki/File:Casa_Rosada_exterior_from_Plaza_de_Mayo.JPG) — resized JPEG
+- img12.jpg: Neo139 — [CC0](https://creativecommons.org/publicdomain/zero/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Banchero03.jpg) — resized JPEG
+- img13.jpg: Manuel Belgrano — [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Flag_of_Argentina.svg) — resized JPEG
+- img15.jpg: Crisco 1492 — [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Renaissance_Center,_Detroit,_Michigan_from_S_2014-12-07.jpg) — resized JPEG
+- img16.jpg: WMrapids — [CC0](https://creativecommons.org/publicdomain/zero/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Michigan_Central_Station_2026.jpg) — resized JPEG
+- img17.jpg: CarbertWiki — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Detroit_Style_Pizza_in_Lloyds_Detroit_Style_Pan.png) — resized JPEG
+- img18.jpg: NikonZ7II — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Trevi_Fountain_-_Roma_cropped.jpg) — resized JPEG
+- img19.jpg: FeaturedPics — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg) — resized JPEG
+- img20.jpg: Shoebill2 — [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Pizza_al_taglio.jpg) — resized JPEG
+- extra9.jpg: Pom'  from France, European Union — [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) — [original source](https://commons.wikimedia.org/wiki/File:Chicago,_Illinois,_USA_(49220815313).jpg) — resized JPEG
+- img22.jpg: ajay_suresh — [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) — [original source](https://commons.wikimedia.org/wiki/File:Chicago_Riverwalk_(51556708640).jpg) — resized JPEG
+- extra0.jpg: Victorgrigas — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) — [original source](https://commons.wikimedia.org/wiki/File:Deep_Dish_Pizza.jpg) — resized JPEG
+- img24.jpg: Antony-22 — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Ambassador_Bridge_2025a.jpg) — resized JPEG
+- img26.jpg: Bingobangobaby — [CC0](https://creativecommons.org/publicdomain/zero/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Windsor-Style_Pizza.jpg) — resized JPEG
+- img27.jpg: Original:   George F. G. Stanley     Modified by:  The original uploader was  Illegitimate Barrister  at   Wikimedia Commons .  The current SVG encoding is a rewrite performed by  MapGrid . — [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Flag_of_Canada_(Pantone).svg) — resized JPEG
+- extra10.jpg: Bank of Canada — [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Obverse_of_$20_banknote,_Canada_1937_Series.jpg) — resized JPEG
+- img29.jpg: ArildV — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Stockholms_stadshus_February_2026_02.jpg) — resized JPEG
+- img30.jpg: Arild Vågen — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Gamla_stan_September_2014_01.jpg) — resized JPEG
+- img31.jpg: Gunnar Creutz — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) — [original source](https://commons.wikimedia.org/wiki/File:Familjepizza_med_kebab_i_Hillerstorp_4493.jpg) — resized JPEG
+- img32.jpg: Jon Harald Søby  and others. — [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Flag_of_Sweden.svg) — resized JPEG
+- extra1.jpg: Sannidhishetty — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Turkish_Pide.jpg) — resized JPEG
+- img37.jpg: David Benbennick  (original author) — [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Flag_of_Turkey.svg) — resized JPEG
+- img38.jpg: Randam — [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Turkish_Lira_Series_Banknotes_(Modern).png) — resized JPEG
+- img39.jpg: Diliff — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) — [original source](https://commons.wikimedia.org/wiki/File:Strasbourg_Cathedral_Exterior_-_Diliff.jpg) — resized JPEG
+- img40.jpg: Photo Claude TRUONG-NGOC — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) — [original source](https://commons.wikimedia.org/wiki/File:Strasbourg_Petite-France_place_Benjamin-Zix_septembre_2015.jpg) — resized JPEG
+- extra2.jpg: Brücke-Osteuropa — [CC0](https://creativecommons.org/publicdomain/zero/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Els%C3%A4sser_Flammkuchen_in_Strasbourg_1.JPG) — resized JPEG
+- img42.jpg: Original:   Unknown   Vector:     SKopp — [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Flag_of_France.svg) — resized JPEG
+- img43.jpg: Syrcsemark  at  English Wikipedia .   Later version was uploaded by  CampTenDMS  at  en.wikipedia . — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) — [original source](https://commons.wikimedia.org/wiki/File:NewHavenCT_Green.jpg) — resized JPEG
+- extra3.jpg: ZhengZhou — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:White_Clam_Pizza.jpg) — resized JPEG
+- img46.jpg: St_Louis_night_expblend.jpg :  Daniel Schwen    derivative work:   ←   fetch    comms — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) — [original source](https://commons.wikimedia.org/wiki/File:St_Louis_night_expblend_cropped.jpg) — resized JPEG
+- img47.jpg: Antony-22 — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Eads_Bridge_2025a.jpg) — resized JPEG
+- img48.jpg: Dale Cruse  from San Francisco, CA, USA — [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) — [original source](https://commons.wikimedia.org/wiki/File:St_Louis_Missouri_pizza_in_cardboard_box.jpg) — resized JPEG
+- img49.jpg: Rdsmith4 — [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/) — [original source](https://commons.wikimedia.org/wiki/File:Independence_Hall.jpg) — resized JPEG
+- img50.jpg: Toniklemm — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Philadelphia_city_hall.jpg) — resized JPEG
+- img51.jpg: Frank DuRoss Jr. a.k.a.  Fduross  of  English Wikipedia — [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/) — [original source](https://commons.wikimedia.org/wiki/File:TomatoPie.jpg) — resized JPEG
+- img52.jpg: Beyond My Ken — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:2021_Rhode_Island_State_House_from_east.jpg) — resized JPEG
+- img53.jpg: xiquinhosilva — [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) — [original source](https://commons.wikimedia.org/wiki/File:Providence_River_from_the_Crawford_Street_Bridge.jpg) — resized JPEG
+- img55.jpg: Famartin — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:2023-09-04_13_02_10_View_northwest_towards_the_Trenton_Makes_Bridge_from_the_east_bank_of_the_Delaware_River_at_low_tide_in_Trenton,_Mercer_County,_New_Jersey.jpg) — resized JPEG
+- img56.jpg: ajay_suresh — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:New_Jersey_State_House_-_2_(55141979306).jpg) — resized JPEG
+- img57.jpg: bnilsen  from Nashville, USA — [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) — [original source](https://commons.wikimedia.org/wiki/File:Sausage_%26_Mushroom_Tomato_Pie_(6177447823).jpg) — resized JPEG
+- img58.jpg: xiquinhosilva — [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) — [original source](https://commons.wikimedia.org/wiki/File:View_of_Buffalo_City_Hall_(cropped).jpg) — resized JPEG
+- img59.jpg: NOAA — [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:A1.23188.1851.LakeErie.143.250m.jpg) — resized JPEG
+- img60.jpg: Altoid52 — [CC0](https://creativecommons.org/publicdomain/zero/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Buffalo-Style_Pizza_Slice.jpg) — resized JPEG
+- img61.jpg: Quintin Soloviev — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Saskatchewan_Legislative_Building_-_Regina.jpg) — resized JPEG
+- img62.jpg: Tintaggon — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) — [original source](https://commons.wikimedia.org/wiki/File:Regina_skyline_from_Wascana_Park.jpg) — resized JPEG
+- img64.jpg: Chicoutimi — [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Le_Plateau-Mont-Royal_-_Mont-Royal.jpg) — resized JPEG
+- img65.jpg: Diego Delso — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_Notre-Dame,_Montreal,_Canad%C3%A1,_2017-08-11,_DD_26-28_HDR.jpg) — resized JPEG
+- img67.jpg: Julian Lupyan — [CC0](https://creativecommons.org/publicdomain/zero/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Palermo_Cathedral_Facade.jpg) — resized JPEG
+- img68.jpg: Holger Uwe Schmitt — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:16._Mai_1897_An_diesem_Tag_wurde_die_Oper_von_Palermo_er%C3%B6ffnet._02.jpg) — resized JPEG
+- img69.jpg: Rino Porrovecchio — [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) — [original source](https://commons.wikimedia.org/wiki/File:Sfincione_palermitano.jpg) — resized JPEG
+- img70.jpg: Holger Uwe Schmitt — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:%22Die_Basilika_San_Nicola_ist_auch_heute_noch_ein_bedeutendes_Pilgerziel%22_01.jpg) — resized JPEG
+- img71.jpg: Benjamin Smith — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Bari_-_Lungomare_Imperatore_Augusto_%26_Mare.jpg) — resized JPEG
+- extra4.jpg: Simona.IT — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Focaccia_Barese.jpg) — resized JPEG
+- img73.jpg: Gunnar Klack — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:2026-06-10-Mole-Antonelliana.jpg) — resized JPEG
+- img74.jpg: Lurens — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Palazzo_Madama,_Torino_crop.jpg) — resized JPEG
+- extra5.jpg: Marco Gilardetti — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Pizza_al_tegamino.jpg) — resized JPEG
+- img76.jpg: Daderot — [CC0](https://creativecommons.org/publicdomain/zero/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Aerial_view_-_Harbour_of_Genoa,_Italy_-_DSC01156.JPG) — resized JPEG
+- img77.jpg: Carlo grifone — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Genova,_A_Lanterna.jpg) — resized JPEG
+- extra6.jpg: Wikipedius — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) — [original source](https://commons.wikimedia.org/wiki/File:Focaccia_genovese.JPG) — resized JPEG
+- img79.jpg: Alexxx1979 — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Tbilisi_IMG_8846_1920.jpg) — resized JPEG
+- extra7.jpg: Tetiana Stepanets — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Adjarian_khachapuri_in_Tbilisi_-_March_2023.jpg) — resized JPEG
+- extra8.jpg: State Council of Heraldry — [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:National_Flag_of_Georgia.jpg) — resized JPEG
+- img83.jpg: საქართველოს ეროვნული ბანკი (National Bank of Georgia) — [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:20_lari._Georgia,_2016_a.png) — resized JPEG
+- img84.jpg: Oussama Tahmaz — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Beirut-Rouche_rock_view1.jpg) — resized JPEG
+- img85.jpg: NicolasGaron — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Mohammad_Al-Amin_Mosque_during_2019_Lebanese_revolution.jpg) — resized JPEG
+- img86.jpg: Elie.ghob — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Zaatar_Mankousheh.jpg) — resized JPEG
+- img87.jpg: Henri Pharaon — [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Flag_of_Lebanon.svg) — resized JPEG
+- img89.jpg: KennyOMG — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Pyramids_of_the_Giza_Necropolis.jpg) — resized JPEG
+- img90.jpg: Jorge Láscar  from Melbourne, Australia — [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) — [original source](https://commons.wikimedia.org/wiki/File:Cairo_Tower_(14795997855).jpg) — resized JPEG
+- img91.jpg: Mohamed Ouda — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Egyptian-food-16.jpg) — resized JPEG
+- img92.jpg: ErrrrrWhat — [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Flag_of_Egypt.svg) — resized JPEG
+- img93.jpg: Szajci — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) — [original source](https://commons.wikimedia.org/wiki/File:EGP_200_Pounds_Apr_2007_(Back).jpg) — resized JPEG
+- img94.jpg: The original uploader was  Bobak  at  English Wikipedia . — [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/) — [original source](https://commons.wikimedia.org/wiki/File:SantoDomingo12-05Oaxaca109.jpg) — resized JPEG
+- img95.jpg: nsaum75       !Dígame¡ ‎ — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) — [original source](https://commons.wikimedia.org/wiki/File:Monte_Alban_West_Side_Platform.jpg) — resized JPEG
+- img96.jpg: The original uploader was  Bobak  at  English Wikipedia . — [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/) — [original source](https://commons.wikimedia.org/wiki/File:Tlayuda12-05oaxaca013x.jpg) — resized JPEG
+- img97.jpg: Omar Alejandro Covarrubias Neri  , 9 April 2006.   Based on the 1968 arms by Francisco Eppens Helguera and Juan Manuel Gabino Villascán. — [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Flag_of_Mexico.svg) — resized JPEG
+- img99.jpg: 3602kiva — [CC0](https://creativecommons.org/publicdomain/zero/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:CollineDuChateau_NiceFrance2022.png) — resized JPEG
+- img100.jpg: Myrabella — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) — [original source](https://commons.wikimedia.org/wiki/File:Cathedrale_Sainte-Reparate_Nice.jpg) — resized JPEG
+- img101.jpg: Cdg83 — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Pissaladi%C3%A8re.jpg) — resized JPEG
+- img102.jpg: ProtoplasmaKid — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Fachada_de_la_Sagrada_Familia_-_2026_-_a.jpg) — resized JPEG
+- img103.jpg: essetefano — [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) — [original source](https://commons.wikimedia.org/wiki/File:Parc_guell_-_panoramio.jpg) — resized JPEG
+- img104.jpg: See original file — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) — [original source](https://commons.wikimedia.org/wiki/File:Coques.JPG) — resized JPEG
+- img105.jpg: RelShot 263 ,  Echando una mano ; earlier version was Pedro A. Gracia Fajardo, escudo de  Manual de Imagen Institucional de la Administración General del Estado — [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Flag_of_Spain.svg) — resized JPEG
+- img106.jpg: Monika Towiańska — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Wawel_(4).jpg) — resized JPEG
+- img107.jpg: Zygmunt Put — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Church_of_Our_Lady_Assumed_into_Heaven,_5_Mariacki_square,_Old_Town,_Krak%C3%B3w,_Poland.jpg) — resized JPEG
+- img108.jpg: MichalPL — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Polish_zapiekanka,_June_2021.jpg) — resized JPEG
+- img109.jpg: See below. — [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Flag_of_Poland.svg) — resized JPEG
+- img111.jpg: Kevin Rutherford — [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) — [original source](https://commons.wikimedia.org/wiki/File:Saigon_Central_Post_Office_(52681461470).jpg) — resized JPEG
+- img112.jpg: Diego Delso — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) — [original source](https://commons.wikimedia.org/wiki/File:Ben_Thanh,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_01.JPG) — resized JPEG
+- img114.jpg: See   File history   below for details. — [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) — [original source](https://commons.wikimedia.org/wiki/File:Flag_of_Vietnam.svg) — resized JPEG
+- img1.jpg: PaestumPaestum — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — [original source](https://commons.wikimedia.org/wiki/File:Castel_dell%27_Ovo.jpg) — resized JPEG
+- img35.jpg: Adli Wahid — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) — [original source](https://commons.wikimedia.org/wiki/File:Hagia_Sophia_(228968325).jpeg) — resized JPEG
+- v18-c9cdf0297a68.jpg: Sharon  VanderKaay from Toronto, Canada — [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) — [original source](https://commons.wikimedia.org/wiki/File:Windsor_Sculpture_Park_%2827919974822%29.jpg) — resized JPEG
+- v18-20f35d204704.jpg: Furkan Akkurt — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) — [original source](https://commons.wikimedia.org/wiki/File:Bosphorus_panorama_with_bridge_from_Kiz_Kulesi_Istanbul_2024.jpg) — resized JPEG
+- v18-4b02b4855584.jpg: falco — [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) — [original source](https://commons.wikimedia.org/wiki/File:Tbilisi_Peace_Bridge_and_Kura_River_by_Falco.jpg) — resized JPEG
+- v18-8f47c103ea4a.jpg: WFProvidence — [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) — [original source](https://commons.wikimedia.org/wiki/File:Waterfire_flicker_image_4.jpg) — resized JPEG
+- v18-b5546515a2e1.jpg: w_lemay — [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) — [original source](https://commons.wikimedia.org/wiki/File:Buffalo_Central_Terminal%2C_Paderewski_Drive%2C_Broadway-Fillmore%2C_Buffalo%2C_NY_-_52560385624.jpg) — resized JPEG
+- v18-38693d5c36b5.jpg: Andy Mitchell from Glasgow, UK — [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) — [original source](https://commons.wikimedia.org/wiki/File:Serpentine_Bench_in_Park_G%C3%BCell_%282924748275%29.jpg) — resized JPEG
+- v18-74fb221f9347.jpg: Baku — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) — [original source](https://commons.wikimedia.org/wiki/File:P.Plebiscito_Napoli.jpg) — resized JPEG
+- v18-4780c182676b.jpg: Terabass — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) — [original source](https://commons.wikimedia.org/wiki/File:New_york_times_square-terabass.jpg) — resized JPEG
+- v18-4bf8498c4733.jpg: Hernán Piñera — [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) — [original source](https://commons.wikimedia.org/wiki/File:Caminito_-_Entrada.jpg) — resized JPEG
+- v18-b3297056a6fd.jpg: 42-BRT — [Public domain]() — [original source](https://commons.wikimedia.org/wiki/File:The_Spirit_of_Detroit_at_night%2C_wide_angle.jpg) — resized JPEG
+- v18-6a3817a27413.jpg: This Photo was taken by Wolfgang Moroder.    Feel free to use my photos, but please mention me as the author and send me a  message.     This image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate.    Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract. — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) — [original source](https://commons.wikimedia.org/wiki/File:Foro_Romano_Musei_Capitolini_Roma.jpg) — resized JPEG
+- v18-b03a074fb474.jpg: Daniel Schwen — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) — [original source](https://commons.wikimedia.org/wiki/File:Chicago_Sears_Tower.jpg) — resized JPEG
+- v18-6a43f6b025fd.jpg: WMrapids — [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) — [original source](https://commons.wikimedia.org/wiki/File:Windsor%2C_Ontario_%28aerial_view%29.jpg) — resized JPEG
+- v18-56271f6c8552.jpg: OleNeitzel — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) — [original source](https://commons.wikimedia.org/wiki/File:Munkbroleden_with_Kornhamstorg_at_Gamla_Stan%2C_Stockholm%2C_Sweden_01.jpg) — resized JPEG
+- v18-ecb573039ed0.jpg: Kris from Seattle, USA — [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) — [original source](https://commons.wikimedia.org/wiki/File:Forest_Park%2C_St_Louis.jpg) — resized JPEG
+- v18-3756affe5c8c.jpg: William Zhang — [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) — [original source](https://commons.wikimedia.org/wiki/File:Liberty_Bell_2017a.jpg) — resized JPEG
+- v18-ec406375d27d.jpg: Quintin Soloviev — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) — [original source](https://commons.wikimedia.org/wiki/File:Providence_RI_skyline.jpg) — resized JPEG
+- v18-25833392fda7.jpg: Kenneth C. Zirkel — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) — [original source](https://commons.wikimedia.org/wiki/File:Old_Barracks_Museum%2C_Trenton%2C_New_Jersey.jpg) — resized JPEG
+- v18-d7d48029284e.jpg: Invest Buffalo Niagara — [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) — [original source](https://commons.wikimedia.org/wiki/File:Canalside_2015.jpg) — resized JPEG
+- v18-8eb6a04bc7ea.jpg: Quintin Soloviev — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) — [original source](https://commons.wikimedia.org/wiki/File:Regina%2C_Saskatchewan.jpg) — resized JPEG
+- v18-e642e4615887.jpg: User Gjm130 on en.wikipedia — [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) — [original source](https://commons.wikimedia.org/wiki/File:Old_Port_of_Montreal_%28French-_Vieux-Port_de_Montr%C3%A9al%29.jpg) — resized JPEG
+- v18-27222ddaa7c5.jpg: chensiyuan — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) — [original source](https://commons.wikimedia.org/wiki/File:Turin_piazza_san_carlo_2009.JPG) — resized JPEG
+- v18-d9695076cac7.jpg: ValeDeNe / Teatroge — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) — [original source](https://commons.wikimedia.org/wiki/File:Piazza_De_Ferrari_vista_da_Palazzo_Ducale%2C_coi_suoi_vari_palazzi%2C_Genova%2C_Italia..jpg) — resized JPEG
+- v18-452c2df3936a.jpg: Alexey Komarov — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) — [original source](https://commons.wikimedia.org/wiki/File:View_of_Tbilisi_from_Tabori_Church_2023-10-08-2.jpg) — resized JPEG
+- v18-e2e499bdf598.jpg: Varun Shiv Kapur from Berkeley, United States — [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) — [original source](https://commons.wikimedia.org/wiki/File:Corniche_beirut_5.jpg) — resized JPEG
+- v18-74e5b401e663.jpg: Heba otefy — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) — [original source](https://commons.wikimedia.org/wiki/File:%D8%AE%D8%A7%D9%86_%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D9%84%D9%8A_1.jpg) — resized JPEG
+- v18-8b5bdf4e3ba2.jpg: Magali M from Nice, France — [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) — [original source](https://commons.wikimedia.org/wiki/File:Place-Mass%C3%A9na_01.jpg) — resized JPEG
+- v18-bfa89451e4b0.jpg: ChristianSchd — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) — [original source](https://commons.wikimedia.org/wiki/File:Casa_Batllo_Overview_Barcelona_Spain_cut.jpg) — resized JPEG
+- v18-18a0e28f7e72.jpg: Jorge Lascar — [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) — [original source](https://commons.wikimedia.org/wiki/File:Sukiennice_and_Main_Market_Square_Krakow_Poland.JPG) — resized JPEG
+- v18-3dfc6b5409b2.jpg: Steffen Schmitz (more photos) — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) — [original source](https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City%2C_City_Hall%2C_2020-01_CN-02.jpg) — resized JPEG
+- v18-21c77ca580d7.jpg: seligmanwaite — [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) — [original source](https://commons.wikimedia.org/wiki/File:Millennium_Park_%285647352059%29.jpg) — resized JPEG
+- v18-0921fe1e8f1e.jpg: Derbrauni — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) — [original source](https://commons.wikimedia.org/wiki/File:Quattro_canti_%28Palermo%29_01.jpg) — resized JPEG
+- v18-7f0d2f2cd467.jpg: Purnawibawa — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) — [original source](https://commons.wikimedia.org/wiki/File:Mount_Vesuvius.jpg) — resized JPEG
+- v18-7b7c864db33c.jpg: Wikimedia Commons contributor (see source) — [Public domain]() — [original source](https://commons.wikimedia.org/wiki/File:Harkness_Tower_in_full.jpg) — resized JPEG
+- v18-e72781831a75.jpg: A.Savin — [FAL](http://artlibre.org/licence/lal/en) — [original source](https://commons.wikimedia.org/wiki/File:Istanbul_asv2020-02_img48_Galata_Tower.jpg) — resized JPEG
+- v18-365b2b4125b4.jpg: LucyDuke — [Public domain]() — [original source](https://commons.wikimedia.org/wiki/File:Pizza_strip.png) — resized JPEG
+- v18-5cd17c688a1c.jpg: Light Write — [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) — [original source](https://commons.wikimedia.org/wiki/File:B%C3%A1nh_tr%C3%A1ng_n%C6%B0%E1%BB%9Bng_TP._H%E1%BB%93_Ch%C3%AD_Minh_-_street_food_in_Ho_Chi_Minh_City%2C_Vietnam.jpg) — resized JPEG
+- v18-901fa405e90a.jpg: Unknown authorUnknown author — [Public domain]() — [original source](https://commons.wikimedia.org/wiki/File:1PESOArgentina.PNG) — resized JPEG
+- v18-0cd6d2246054.jpg: Larsgon — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) — [original source](https://commons.wikimedia.org/wiki/File:1_krona_2008%2C_1_krona_2016%2C_5_kronor_1990%2C_5_kronor_2016.jpg) — resized JPEG
+- v18-68f32c981e8b.jpg: Grachifan — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) — [original source](https://commons.wikimedia.org/wiki/File:1000_Lebanese_pounds_banknote.jpg) — resized JPEG
+- v18-fef6bca01033.jpg: Inri — [Public domain]() — [original source](https://commons.wikimedia.org/wiki/File:10_pesos_de_M%C3%A9xico_de_1974-1977_%28cospel%29.jpg) — resized JPEG
+- v18-d62a0e5ba18f.jpg: Gabinet Numizmatyczny Damian Marciniak — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) — [original source](https://commons.wikimedia.org/wiki/File:5_z%C5%82otych_1931.jpg) — resized JPEG
+- v18-9b7dee429a4c.jpg: leafernbach — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) — [original source](https://commons.wikimedia.org/wiki/File:Place_Kl%C3%A9ber%2C_Strasbourg.jpg) — resized JPEG
+- v18-60b2c33aae7b.jpg: Farragutful — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) — [original source](https://commons.wikimedia.org/wiki/File:Sterling_Memorial_Library_-_Yale_University.jpg) — resized JPEG
+- v18-f25219bff614.jpg: Horcrux92 — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) — [original source](https://commons.wikimedia.org/wiki/File:Bari%2C_castello_svevo.jpg) — resized JPEG
+- v18-b6ce2bcf2331.jpg: Nadia López García — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) — [original source](https://commons.wikimedia.org/wiki/File:Catedral_de_Oaxaca.jpg) — resized JPEG
+- v18-e918167844ee.jpg: MATOP 0506 — [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) — [original source](https://commons.wikimedia.org/wiki/File:Vietnam_500_dong_banknote%2C_1988_obverse_side.jpg) — resized JPEG
+- v18-aec5a72f8469.jpg: Tony Webster from Minneapolis, Minnesota, United States — [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) — [original source](https://commons.wikimedia.org/wiki/File:Twenty_Dollar_Bill_-_Currency_from_Canada_%2845287899755%29.jpg) — resized JPEG
+
+## Destination media index
+
+- **Naples**: pizza: img2.jpg, flag: img3.jpg, currency: img4.jpg, photo: img1.jpg, arrival: v18-74fb221f9347.jpg, landmark: v18-7f0d2f2cd467.jpg
+- **New York City**: photo: img5.jpg, landmark: img6.jpg, pizza: img7.jpg, flag: img8.jpg, currency: img9.jpg, arrival: v18-4780c182676b.jpg
+- **Buenos Aires**: photo: img10.jpg, landmark: img11.jpg, pizza: img12.jpg, flag: img13.jpg, arrival: v18-4bf8498c4733.jpg, currency: v18-901fa405e90a.jpg
+- **Detroit**: photo: img15.jpg, landmark: img16.jpg, pizza: img17.jpg, flag: img8.jpg, currency: img9.jpg, arrival: v18-b3297056a6fd.jpg
+- **Rome**: photo: img18.jpg, landmark: img19.jpg, pizza: img20.jpg, flag: img3.jpg, currency: img4.jpg, arrival: v18-6a3817a27413.jpg
+- **Chicago**: photo: v18-21c77ca580d7.jpg, landmark: img22.jpg, pizza: extra0.jpg, flag: img8.jpg, currency: img9.jpg, arrival: v18-b03a074fb474.jpg
+- **Windsor**: photo: img24.jpg, pizza: img26.jpg, flag: img27.jpg, currency: v18-aec5a72f8469.jpg, landmark: v18-c9cdf0297a68.jpg, arrival: v18-6a43f6b025fd.jpg
+- **Stockholm**: photo: img29.jpg, landmark: img30.jpg, pizza: img31.jpg, flag: img32.jpg, arrival: v18-56271f6c8552.jpg, currency: v18-0cd6d2246054.jpg
+- **Istanbul**: pizza: extra1.jpg, flag: img37.jpg, currency: img38.jpg, photo: img35.jpg, landmark: v18-20f35d204704.jpg, arrival: v18-e72781831a75.jpg
+- **Strasbourg**: photo: img39.jpg, landmark: img40.jpg, pizza: extra2.jpg, flag: img42.jpg, currency: img4.jpg, arrival: v18-9b7dee429a4c.jpg
+- **New Haven**: photo: img43.jpg, pizza: extra3.jpg, flag: img8.jpg, currency: img9.jpg, landmark: v18-7b7c864db33c.jpg, arrival: v18-60b2c33aae7b.jpg
+- **St. Louis**: photo: img46.jpg, landmark: img47.jpg, pizza: img48.jpg, flag: img8.jpg, currency: img9.jpg, arrival: v18-ecb573039ed0.jpg
+- **Philadelphia**: photo: img49.jpg, landmark: img50.jpg, pizza: img51.jpg, flag: img8.jpg, currency: img9.jpg, arrival: v18-3756affe5c8c.jpg
+- **Providence**: photo: img52.jpg, landmark: v18-8f47c103ea4a.jpg, flag: img8.jpg, currency: img9.jpg, arrival: v18-ec406375d27d.jpg, pizza: v18-365b2b4125b4.jpg
+- **Trenton**: photo: img55.jpg, landmark: img56.jpg, pizza: img57.jpg, flag: img8.jpg, currency: img9.jpg, arrival: v18-25833392fda7.jpg
+- **Buffalo**: photo: img58.jpg, landmark: v18-b5546515a2e1.jpg, pizza: img60.jpg, flag: img8.jpg, currency: img9.jpg, arrival: v18-d7d48029284e.jpg
+- **Regina**: photo: img61.jpg, landmark: img62.jpg, flag: img27.jpg, currency: v18-aec5a72f8469.jpg, arrival: v18-8eb6a04bc7ea.jpg
+- **Montreal**: photo: img64.jpg, landmark: img65.jpg, flag: img27.jpg, currency: v18-aec5a72f8469.jpg, arrival: v18-e642e4615887.jpg
+- **Palermo**: photo: img67.jpg, landmark: img68.jpg, pizza: img69.jpg, flag: img3.jpg, currency: img4.jpg, arrival: v18-0921fe1e8f1e.jpg
+- **Bari**: photo: img70.jpg, landmark: img71.jpg, pizza: extra4.jpg, flag: img3.jpg, currency: img4.jpg, arrival: v18-f25219bff614.jpg
+- **Turin**: photo: img73.jpg, landmark: img74.jpg, pizza: extra5.jpg, flag: img3.jpg, currency: img4.jpg, arrival: v18-27222ddaa7c5.jpg
+- **Genoa**: photo: img76.jpg, landmark: img77.jpg, pizza: extra6.jpg, flag: img3.jpg, currency: img4.jpg, arrival: v18-d9695076cac7.jpg
+- **Tbilisi**: photo: img79.jpg, pizza: extra7.jpg, flag: extra8.jpg, currency: img83.jpg, landmark: v18-4b02b4855584.jpg, arrival: v18-452c2df3936a.jpg
+- **Beirut**: photo: img84.jpg, landmark: img85.jpg, pizza: img86.jpg, flag: img87.jpg, arrival: v18-e2e499bdf598.jpg, currency: v18-68f32c981e8b.jpg
+- **Cairo**: photo: img89.jpg, landmark: img90.jpg, pizza: img91.jpg, flag: img92.jpg, currency: img93.jpg, arrival: v18-74e5b401e663.jpg
+- **Oaxaca City**: photo: img94.jpg, landmark: img95.jpg, pizza: img96.jpg, flag: img97.jpg, currency: v18-fef6bca01033.jpg, arrival: v18-b6ce2bcf2331.jpg
+- **Nice**: photo: img99.jpg, landmark: img100.jpg, pizza: img101.jpg, flag: img42.jpg, currency: img4.jpg, arrival: v18-8b5bdf4e3ba2.jpg
+- **Barcelona**: photo: img102.jpg, landmark: v18-38693d5c36b5.jpg, pizza: img104.jpg, flag: img105.jpg, currency: img4.jpg, arrival: v18-bfa89451e4b0.jpg
+- **Kraków**: photo: img106.jpg, landmark: img107.jpg, pizza: img108.jpg, flag: img109.jpg, arrival: v18-18a0e28f7e72.jpg, currency: v18-d62a0e5ba18f.jpg
+- **Ho Chi Minh City**: photo: img111.jpg, landmark: img112.jpg, flag: img114.jpg, arrival: v18-3dfc6b5409b2.jpg, pizza: v18-5cd17c688a1c.jpg, currency: v18-e918167844ee.jpg
