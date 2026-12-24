@@ -1,0 +1,17 @@
+Where in the World is Christa with Her Pizza? — v18.1
+A small patch for the already deployed v18 game.
+
+Changes:
+- Kids Mode: zero required geography clues at every stop, including the final destination. No change in points, travel funds, or pursuit for opening the deduction screen. Adult Mode retains the three-clue final challenge.
+- Leaderboard: Play Again returns to the title screen, ready to choose a new mission. If a configured leaderboard has an unsubmitted score, the player can cancel and submit the score first. Previously submitted global scores and recent destination history remain intact.
+- Evidence theory is clearly marked as an optional bonus.
+
+Install:
+1. Extract the ZIP; open the Pizza-Challenge-v18.1 folder.
+2. Open https://github.com/TheChoolulu/Pizza-Challenge on its main branch.
+3. Code > Add file > Upload files. Upload ONLY app.js and index.html to the repository root. Do not upload INSTALL.txt or the containing folder.
+4. Commit changes. In Actions, wait for the newest Pages deployment green check.
+5. Open https://thechoolulu.github.io/Pizza-Challenge/ and refresh. Existing saved missions remain compatible.
+No assets, data, photo files, styles, Supabase configuration, or SQL changes are needed.
+
+Validation: JavaScript syntax, simulated gameplay across all 30 destinations and five difficulties in both modes (300 final-stop checks), points/pursuit, Play Again, unsent-score confirmation, submission and destination history retention passed. Actual live GitHub Pages and Supabase were not tested.
